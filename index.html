@@ -20,12 +20,14 @@
   html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #F7FAFD; overscroll-behavior: none; }
   iframe { position: fixed; top: 0; left: 0; border: 0; width: 100%; height: 100%; height: 100dvh; display: block; }
   /* Cache la barre ajoutée par l'hébergeur en bas de l'app (l'app garde une marge basse pour son contenu). */
-  .cache { position: fixed; left: 0; right: 0; bottom: 0; height: 46px; background: #F7FAFD; z-index: 2; }
+  .cache { position: fixed; left: 0; right: 0; bottom: 0; height: 46px; background: #F7FAFD; z-index: 2;
+           display: flex; align-items: center; justify-content: center; font: 13px -apple-system, "Segoe UI", sans-serif; color: #5B6B80; }
+  .cache a { color: #2563EB; text-decoration: none; margin-left: .35em; }
 </style>
 </head>
 <body>
 <iframe src="https://suivi-edouard.streamlit.app/?embed=true&acces=lien" title="Suivi de performance" allow="clipboard-write; fullscreen"></iframe>
-<div class="cache"></div>
+<div class="cache">Chargement long ?<a href="https://suivi-edouard.streamlit.app/" target="_top">Ouvrir en plein écran</a></div>
 <script>
   // Remet la page en place si Safari l'a décalée (clavier, zoom automatique).
   const recaler = () => window.scrollTo(0, 0);
